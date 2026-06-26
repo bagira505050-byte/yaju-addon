@@ -1,0 +1,44 @@
+{
+	"type": "minecraftBedrock",
+	"name": "野獣の叫びアドオン",
+	"namespace": "yaju_addon",
+	"authors": [
+		"Bagira"
+	],
+	"targetVersion": "1.26.0",
+	"description": "野獣の鉱石や野獣の刃を追加するアドオン",
+	"experimentalGameplay": {
+		"upcomingCreatorFeatures": false,
+		"experimentalCreatorCameraFeatures": false,
+		"enableGameTestFramework": false,
+		"renderDragonFeatures": false,
+		"educationEdition": false
+	},
+	"bdsProject": false,
+	"packs": {
+		"behaviorPack": "./BP",
+		"resourcePack": "./RP"
+	},
+	"worlds": [
+		"./worlds/*"
+	],
+	"compiler": {
+		"plugins": [
+			"generatorScripts",
+			"typeScript",
+			"entityIdentifierAlias",
+			"customEntityComponents",
+			"customItemComponents",
+			"customBlockComponents",
+			"customCommands",
+			"moLang",
+			"formatVersionCorrection",
+			[
+				"simpleRewrite",
+				{
+					"packName": "野獣の叫びアドオン"
+				}
+			]
+		]
+	}
+}

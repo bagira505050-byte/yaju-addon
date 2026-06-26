@@ -1,0 +1,52 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"Bagira"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "pack.name",
+		"description": "pack.description",
+		"min_engine_version": [
+			1,
+			26,
+			0
+		],
+		"uuid": "fbcfe35a-4cd3-4618-bb9e-3e495fe9adda",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "0a13469c-0a8c-43f4-b21e-7d7edc4f51d7",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "629940ba-7c98-4fb0-8a0e-f84eecdfaadb",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}
